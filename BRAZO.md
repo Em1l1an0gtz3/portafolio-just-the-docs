@@ -28,7 +28,9 @@ Modelamos las piezas del brazo y las acomodamos en el programa de diseño para p
 
 ## Vista del diseño 
 
-## Corte láser 
+## Corte láser
+
+![Vista de las piezas cortadas]({{ '/VISTADEPIEZASCOR.jpeg' | relative_url }}) 
 
 
 ## brazo ensamblado
