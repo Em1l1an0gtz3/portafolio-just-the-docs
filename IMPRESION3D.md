@@ -40,11 +40,10 @@ Primero realize un dibujo de un f1 en mi libreta y luego empeze a implementar fo
 
 Mediante progresaba el diseño, lo fui detallando poco a poco y posterior a eso empecé a agregarle las letras IBERO
 
-### Corte y patrón circular
+### Corte, patrón circular y diseño terminado
 
 Una vez ya puestas las letras, comencé a separar las piezas del f1 ya que la a la impresión le convenía que se imprimieran las piezas individualmente y luego emsamblarlo
 
-### Diseño terminado
 
 ![Planos del F1 terminado]({{ '/PLANOS3DF1.jpeg' | relative_url }})
 
