@@ -24,8 +24,10 @@ Modelamos las piezas del brazo y las acomodamos en el programa de diseño para p
 ## Vistas del diseño
 
 
-## Corte láser y brazo ensamblado
+## Corte láser 
 
+
+## brazo ensamblado
 
 
 ## Fabricación
