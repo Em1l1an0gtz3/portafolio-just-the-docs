@@ -37,6 +37,11 @@ Modelamos las piezas del brazo y las acomodamos en el programa de diseño para p
 
 ## Brazo ensamblado
 
+<video controls width="100%">
+  <source src="{{ '/VIDEOBRAZO.mp4' | relative_url }}" type="video/mp4">
+  Tu navegador no puede reproducir este video.
+</video>
+
 
 ## Fabricación
 
