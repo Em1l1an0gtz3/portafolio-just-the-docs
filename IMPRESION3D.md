@@ -30,9 +30,13 @@ El diseño se realizó en Solidworks
 
 ### Bocetos iniciales
 
+![Boceto inicial del F1]({{ '/BOCETOF13D.jpeg' | relative_url }})
+
 Primero realize un dibujo de un f1 en mi libreta y luego empeze a implementar formas en SolidWorks
 
 ### Detalles menores
+
+![Letras IBERO en el F1]({{ '/F1LETRASIBERO.jpeg' | relative_url }})
 
 Mediante progresaba el diseño, lo fui detallando poco a poco y posterior a eso empecé a agregarle las letras IBERO
 
@@ -41,6 +45,8 @@ Mediante progresaba el diseño, lo fui detallando poco a poco y posterior a eso 
 Una vez ya puestas las letras, comencé a separar las piezas del f1 ya que la a la impresión le convenía que se imprimieran las piezas individualmente y luego emsamblarlo
 
 ### Diseño terminado
+
+![Planos del F1 terminado]({{ '/PLANOS3DF1.jpeg' | relative_url }})
 
 Con esta secuencia pude considerar mi proyecto como un exito
 ---
@@ -64,6 +70,8 @@ Después de imprimir se retiraron los soportes para revisar el acabado de la fig
 ---
 
 ## 4. Resultados finales
+
+![Resultados finales de impresión 3D]({{ '/RESULTADOS3D.jpeg' | relative_url }})
 
 ### F1
 
