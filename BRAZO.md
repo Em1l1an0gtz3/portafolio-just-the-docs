@@ -25,7 +25,6 @@ Modelamos las piezas del brazo y las acomodamos en el programa de diseño para p
 
 ![Diseño de las piezas del brazo]({{ '/DISEÑODEPIEZAS.jpeg' | relative_url }})
 
-## Vistas del diseño
 
 
 ## Corte láser 
