@@ -40,6 +40,8 @@ Después del corte láser, quedaron seis piezas de MDF: cuatro lados y dos tapas
 
 ## Resultado final
 
+![Resultado final del cuadrado]({{ '/CUADRADOFINAL.jpeg' | relative_url }})
+
 ## Material de referencia
 
 - Presentación de la actividad: *Corte Laser*.
