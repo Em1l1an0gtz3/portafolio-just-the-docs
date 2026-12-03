@@ -35,7 +35,7 @@ Modelamos las piezas del brazo y las acomodamos en el programa de diseño para p
 ![Vista de las piezas cortadas]({{ '/VISTADEPIEZASCOR.jpeg' | relative_url }}) 
 
 
-## brazo ensamblado
+## Brazo ensamblado
 
 
 ## Fabricación
