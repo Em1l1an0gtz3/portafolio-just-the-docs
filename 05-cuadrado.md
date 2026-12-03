@@ -45,4 +45,4 @@ Después del corte láser, quedaron seis piezas de MDF: cuatro lados y dos tapas
 ## Material de referencia
 
 - Presentación de la actividad: *Corte Laser*.
-- Manual para la cortadora láser, de Alejandro Arellano Cacho.
+
