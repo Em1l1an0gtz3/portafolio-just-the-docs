@@ -21,6 +21,10 @@ En este proyecto de medio semestre, realizado en pareja, diseñamos un brazo rob
 
 Modelamos las piezas del brazo y las acomodamos en el programa de diseño para prepararlas para el corte. El diseño muestra la base, los eslabones, los soportes de los servos y las piezas de la pinza.
 
+![Diseño de la pinza]({{ '/DISEÑODEPINZA.jpeg' | relative_url }})
+
+![Diseño de las piezas del brazo]({{ '/DISEÑODEPIEZAS.jpeg' | relative_url }})
+
 ## Vistas del diseño
 
 
