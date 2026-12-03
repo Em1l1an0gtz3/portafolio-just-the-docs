@@ -53,3 +53,8 @@ Modelamos las piezas del brazo y las acomodamos en el programa de diseño para p
 ## Evaluación solicitada
 
 Para obtener 9, la pinza debía tomar una pelota y sostenerla durante 5 segundos usando los potenciómetros, con video de evidencia. Para obtener 10, tres equipos debían pasarse la pelota sin dejarla caer y sostenerla 5 segundos en cada robot. Estos puntos son los criterios del proyecto; el resultado de nuestras pruebas se documenta en la Semana 5.
+
+<video controls width="100%">
+  <source src="{{ '/VIDEOFINALBRAZO.mp4' | relative_url }}" type="video/mp4">
+  Tu navegador no puede reproducir este video.
+</video>
