@@ -127,11 +127,11 @@ En esta primera sección se trabajó con las salidas digitales del Arduino. Esta
 
 ## Circuito 0
 
-![Circuito 0 en Tinkercad](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/0-0.png
+![Circuito 0 en Tinkercad](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/0-0.png)
 
 <p align="center"><em>Imagen del circuito 0 realizado en Tinkercad junto con su código.</em></p>
 
-![Circuito 0 físico](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/foto0y1.jpg
+![Circuito 0 físico](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/foto0y1.jpg)
 
 <p align="center"><em>Imagen de la elaboración física del circuito 0.</em></p>
 
@@ -139,11 +139,11 @@ En esta primera sección se trabajó con las salidas digitales del Arduino. Esta
 
 ## Circuito 1
 
-![Circuito 1 en Tinkercad](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/1-1.png
+![Circuito 1 en Tinkercad](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/1-1.png)
 
 <p align="center"><em>Imagen del circuito 1 realizado en Tinkercad junto con su código.</em></p>
 
-![Circuito 1 físico](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/foto0y1.jpg
+![Circuito 1 físico](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/foto0y1.jpg)
 
 <p align="center"><em>Imagen de la elaboración física del circuito 1.</em></p>
 
@@ -151,11 +151,11 @@ En esta primera sección se trabajó con las salidas digitales del Arduino. Esta
 
 ## Circuito 2
 
-![Circuito 2 en Tinkercad](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/1-2.png
+![Circuito 2 en Tinkercad](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/1-2.png)
 
 <p align="center"><em>Imagen del circuito 2 realizado en Tinkercad junto con su código.</em></p>
 
-![Circuito 2 físico](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/foto%25202y3.jpg
+![Circuito 2 físico](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/foto%202y3.jpg)
 
 <p align="center"><em>Imagen de la elaboración física del circuito 2.</em></p>
 
@@ -163,11 +163,11 @@ En esta primera sección se trabajó con las salidas digitales del Arduino. Esta
 
 ## Circuito 3
 
-![Circuito 3 en Tinkercad](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/1-3.png
+![Circuito 3 en Tinkercad](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/1-3.png)
 
 <p align="center"><em>Imagen del circuito 3 realizado en Tinkercad junto con su código.</em></p>
 
-![Circuito 3 físico](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/foto%25202y3.jpg
+![Circuito 3 físico](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/foto%202y3.jpg)
 
 <p align="center"><em>Imagen de la elaboración física del circuito 3.</em></p>
 
@@ -175,11 +175,11 @@ En esta primera sección se trabajó con las salidas digitales del Arduino. Esta
 
 ## Circuito 4
 
-![Circuito 4 en Tinkercad](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/1-4.png
+![Circuito 4 en Tinkercad](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/1-4.png)
 
 <p align="center"><em>Imagen del circuito 4 realizado en Tinkercad junto con su código.</em></p>
 
-![Circuito 4 físico](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/foto%25204.jpg
+![Circuito 4 físico](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/foto%204.jpg)
 
 <p align="center"><em>Imagen de la elaboración física del circuito 4.</em></p>
 
@@ -187,11 +187,11 @@ En esta primera sección se trabajó con las salidas digitales del Arduino. Esta
 
 ## Circuito 5
 
-![Circuito 5 en Tinkercad](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/1-5.png
+![Circuito 5 en Tinkercad](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/1-5.png)
 
 <p align="center"><em>Imagen del circuito 5 realizado en Tinkercad junto con su código.</em></p>
 
-![Circuito 5 físico](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/foto%25205.jpg
+![Circuito 5 físico](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/foto%205.jpg)
 
 <p align="center"><em>Imagen de la elaboración física del circuito 5.</em></p>
 
@@ -199,11 +199,11 @@ En esta primera sección se trabajó con las salidas digitales del Arduino. Esta
 
 ## Circuito 6
 
-![Circuito 6 en Tinkercad](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/1-6.png
+![Circuito 6 en Tinkercad](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/1-6.png)
 
 <p align="center"><em>Imagen del circuito 6 realizado en Tinkercad junto con su código.</em></p>
 
-![Circuito 6 físico](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/foto%25206.jpg
+![Circuito 6 físico](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/foto%206.jpg)
 
 <p align="center"><em>Imagen de la elaboración física del circuito 6.</em></p>
 
@@ -211,11 +211,11 @@ En esta primera sección se trabajó con las salidas digitales del Arduino. Esta
 
 ## Circuito 7
 
-![Circuito 7 en Tinkercad](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/1-7.png
+![Circuito 7 en Tinkercad](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/1-7.png)
 
 <p align="center"><em>Imagen del circuito 7 realizado en Tinkercad junto con su código.</em></p>
 
-![Circuito 7 físico](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/foto%25207.jpg
+![Circuito 7 físico](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/foto%207.jpg)
 
 <p align="center"><em>Imagen de la elaboración física del circuito 7.</em></p>
 
@@ -223,11 +223,11 @@ En esta primera sección se trabajó con las salidas digitales del Arduino. Esta
 
 ## Circuito 8
 
-![Circuito 8 en Tinkercad](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/1-8.png
+![Circuito 8 en Tinkercad](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/1-8.png)
 
 <p align="center"><em>Imagen del circuito 8 realizado en Tinkercad junto con su código.</em></p>
 
-![Circuito 8 físico](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/foto%25208.jpg
+![Circuito 8 físico](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/foto%208.jpg)
 
 <p align="center"><em>Imagen de la elaboración física del circuito 8.</em></p>
 
@@ -235,11 +235,11 @@ En esta primera sección se trabajó con las salidas digitales del Arduino. Esta
 
 ## Circuito 9
 
-![Circuito 9 en Tinkercad](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/1-9.png
+![Circuito 9 en Tinkercad](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/1-9.png)
 
 <p align="center"><em>Imagen del circuito 9 realizado en Tinkercad junto con su código.</em></p>
 
-![Circuito 9 físico](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/foto%25209.jpg
+![Circuito 9 físico](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/foto%209.jpg)
 
 <p align="center"><em>Imagen de la elaboración física del circuito 9.</em></p>
 
@@ -255,11 +255,11 @@ En esta sección se utilizaron las entradas digitales del Arduino. Estas entrada
 
 ## Circuito 10
 
-![Circuito 10 en Tinkercad](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/1-10.png
+![Circuito 10 en Tinkercad](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/1-10.png)
 
 <p align="center"><em>Imagen del circuito 10 realizado en Tinkercad junto con su código.</em></p>
 
-![Circuito 10 físico](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/foto%252010y12.png
+![Circuito 10 físico](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/foto%2010y12.png)
 
 <p align="center"><em>Imagen de la elaboración física del circuito 10.</em></p>
 
@@ -267,11 +267,11 @@ En esta sección se utilizaron las entradas digitales del Arduino. Estas entrada
 
 ## Circuito 11
 
-![Circuito 11 en Tinkercad](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/2-11.png
+![Circuito 11 en Tinkercad](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/2-11.png)
 
 <p align="center"><em>Imagen del circuito 11 realizado en Tinkercad junto con su código.</em></p>
 
-![Circuito 11 físico](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/foto%252011.jpg
+![Circuito 11 físico](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/foto%2011.jpg)
 
 <p align="center"><em>Imagen de la elaboración física del circuito 11.</em></p>
 
@@ -279,11 +279,11 @@ En esta sección se utilizaron las entradas digitales del Arduino. Estas entrada
 
 ## Circuito 12
 
-![Circuito 12 en Tinkercad](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/2-12.png
+![Circuito 12 en Tinkercad](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/2-12.png)
 
 <p align="center"><em>Imagen del circuito 12 realizado en Tinkercad junto con su código.</em></p>
 
-![Circuito 12 físico](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/foto%252010y12.png
+![Circuito 12 físico](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/foto%2010y12.png)
 
 <p align="center"><em>Imagen de la elaboración física del circuito 12.</em></p>
 
@@ -291,11 +291,11 @@ En esta sección se utilizaron las entradas digitales del Arduino. Estas entrada
 
 ## Circuito 13
 
-![Circuito 13 en Tinkercad](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/2-13.png
+![Circuito 13 en Tinkercad](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/2-13.png)
 
 <p align="center"><em>Imagen del circuito 13 realizado en Tinkercad junto con su código.</em></p>
 
-![Circuito 13 físico](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/foto%252013.jpg
+![Circuito 13 físico](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/foto%2013.jpg)
 
 <p align="center"><em>Imagen de la elaboración física del circuito 13.</em></p>
 
@@ -303,11 +303,11 @@ En esta sección se utilizaron las entradas digitales del Arduino. Estas entrada
 
 ## Circuito 14
 
-![Circuito 14 en Tinkercad](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/2-14.png
+![Circuito 14 en Tinkercad](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/2-14.png)
 
 <p align="center"><em>Imagen del circuito 14 realizado en Tinkercad junto con su código.</em></p>
 
-![Circuito 14 físico](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/foto%252014.jpg
+![Circuito 14 físico](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/foto%2014.jpg)
 
 <p align="center"><em>Imagen de la elaboración física del circuito 14.</em></p>
 
@@ -315,11 +315,11 @@ En esta sección se utilizaron las entradas digitales del Arduino. Estas entrada
 
 ## Circuito 15
 
-![Circuito 15 en Tinkercad](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/1-15.png
+![Circuito 15 en Tinkercad](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/1-15.png)
 
 <p align="center"><em>Imagen del circuito 15 realizado en Tinkercad junto con su código.</em></p>
 
-![Circuito 15 físico](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/foto%252015.jpg
+![Circuito 15 físico](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/foto%2015.jpg)
 
 <p align="center"><em>Imagen de la elaboración física del circuito 15.</em></p>
 
@@ -327,11 +327,11 @@ En esta sección se utilizaron las entradas digitales del Arduino. Estas entrada
 
 ## Circuito 16
 
-![Circuito 16 en Tinkercad](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/2-16.png
+![Circuito 16 en Tinkercad](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/2-16.png)
 
 <p align="center"><em>Imagen del circuito 16 realizado en Tinkercad junto con su código.</em></p>
 
-![Circuito 16 físico](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/foto%252016.jpg
+![Circuito 16 físico](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/foto%2016.jpg)
 
 <p align="center"><em>Imagen de la elaboración física del circuito 16.</em></p>
 
@@ -347,11 +347,11 @@ En esta sección se trabajó con servomotores. Estos motores permiten controlar 
 
 ## Circuito 17
 
-![Circuito 17 en Tinkercad](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/3-17.png
+![Circuito 17 en Tinkercad](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/3-17.png)
 
 <p align="center"><em>Imagen del circuito 17 realizado en Tinkercad junto con su código.</em></p>
 
-![Circuito 17 físico](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/foto%252017y18.jpg
+![Circuito 17 físico](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/foto%2017y18.jpg)
 
 <p align="center"><em>Imagen de la elaboración física del circuito 17.</em></p>
 
@@ -359,11 +359,11 @@ En esta sección se trabajó con servomotores. Estos motores permiten controlar 
 
 ## Circuito 18
 
-![Circuito 18 en Tinkercad](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/3-18.png
+![Circuito 18 en Tinkercad](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/3-18.png)
 
 <p align="center"><em>Imagen del circuito 18 realizado en Tinkercad junto con su código.</em></p>
 
-![Circuito 18 físico](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/foto%252017y18.jpg
+![Circuito 18 físico](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/foto%2017y18.jpg)
 
 <p align="center"><em>Imagen de la elaboración física del circuito 18.</em></p>
 
@@ -371,11 +371,11 @@ En esta sección se trabajó con servomotores. Estos motores permiten controlar 
 
 ## Circuito 19
 
-![Circuito 19 en Tinkercad](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/3-19.png
+![Circuito 19 en Tinkercad](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/3-19.png)
 
 <p align="center"><em>Imagen del circuito 19 realizado en Tinkercad junto con su código.</em></p>
 
-![Circuito 19 físico](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/foto%252019.jpg
+![Circuito 19 físico](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/foto%2019.jpg)
 
 <p align="center"><em>Imagen de la elaboración física del circuito 19.</em></p>
 
@@ -383,11 +383,11 @@ En esta sección se trabajó con servomotores. Estos motores permiten controlar 
 
 ## Circuito 19.2
 
-![Circuito 19.2 en Tinkercad](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/3-19.2.png
+![Circuito 19.2 en Tinkercad](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/3-19.2.png)
 
 <p align="center"><em>Imagen del circuito 19.2 realizado en Tinkercad junto con su código.</em></p>
 
-![Circuito 19.2 físico](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/foto%252019.2.jpg
+![Circuito 19.2 físico](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/foto%2019.2.jpg)
 
 <p align="center"><em>Imagen de la elaboración física del circuito 19.2 .</em></p>
 
@@ -395,11 +395,11 @@ En esta sección se trabajó con servomotores. Estos motores permiten controlar 
 
 ## Circuito 20
 
-![Circuito 20 en Tinkercad](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/3-20.png
+![Circuito 20 en Tinkercad](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/3-20.png)
 
 <p align="center"><em>Imagen del circuito 20 realizado en Tinkercad junto con su código.</em></p>
 
-![Circuito 20 físico](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/foto%252020.jpg
+![Circuito 20 físico](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/foto%2020.jpg)
 
 <p align="center"><em>Imagen de la elaboración física del circuito 20.</em></p>
 
@@ -407,11 +407,11 @@ En esta sección se trabajó con servomotores. Estos motores permiten controlar 
 
 ## Circuito 21
 
-![Circuito 21 en Tinkercad](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/3-21.png
+![Circuito 21 en Tinkercad](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/3-21.png)
 
 <p align="center"><em>Imagen del circuito 21 realizado en Tinkercad junto con su código.</em></p>
 
-![Circuito 21 físico](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/foto%252021.jpgg
+![Circuito 21 físico](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/foto%2021.jpg)
 
 <p align="center"><em>Imagen de la elaboración física del circuito 21.</em></p>
 
@@ -423,6 +423,7 @@ Durante esta actividad aprendí por primera vez a utilizar Arduino y Arduino IDE
 Primero trabajé con salidas digitales para controlar LEDs y un display de 7 segmentos. Después utilicé entradas digitales, como los botones, para hacer que el Arduino respondiera cuando los presionaba. Finalmente, aprendí a controlar servomotores y a cambiar su posición, lo cual fue de las partes que más me llamó la atención porque pude ver de una manera más clara cómo el código puede producir un movimiento físico.
 
 Hacer primero los circuitos en Tinkercad me ayudó bastante a entender las conexiones y a encontrar algunos errores antes de armarlos físicamente. Aun así, pasar todo a la protoboard real fue un verdadero reto, ya que cualquier cable mal conectado podía hacer que el circuito no funcionara. Aunque en algunos momentos fue un poco frustrante, también fue satisfactorio ver que los circuitos finalmente funcionaban. Con esta práctica comprendí mejor la relación que existe entre el código, las conexiones y los componentes electrónicos, además de que adquirí una idea más clara de todo lo que se puede crear utilizando Arduino.
+
 
 ---
 
