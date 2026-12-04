@@ -9,7 +9,7 @@ nav_order: 1
 Bienvenido a mi portafolio.
 
 <div class="profile-card">
-  <img class="profile-card__image" src="{{ '/INGEMI.jpeg' | relative_url }}" alt="Fotografía de Emiliano Gutiérrez">
+  <img class="profile-card__image" src="{{ '/EMICONIÑAKI.jpeg' | relative_url }}" alt="Fotografía de Emiliano Gutiérrez">
   <div class="profile-card__text">
     **Ingeniería Mecatrónica y Sistemas Ciberfísicos · IBERO**
 
