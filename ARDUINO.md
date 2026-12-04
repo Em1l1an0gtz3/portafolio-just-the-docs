@@ -265,64 +265,6 @@ En esta sección se utilizaron las entradas digitales del Arduino. Estas entrada
 
 ---
 
-## Circuito 11
-
-
-<p align="center"><em>Imagen del circuito 11 realizado en Tinkercad junto con su código.</em></p>
-
-
-<p align="center"><em>Imagen de la elaboración física del circuito 11.</em></p>
-
----
-
-## Circuito 12
-
-
-<p align="center"><em>Imagen del circuito 12 realizado en Tinkercad junto con su código.</em></p>
-
-
-<p align="center"><em>Imagen de la elaboración física del circuito 12.</em></p>
-
----
-
-## Circuito 13
-
-
-<p align="center"><em>Imagen del circuito 13 realizado en Tinkercad junto con su código.</em></p>
-
-
-<p align="center"><em>Imagen de la elaboración física del circuito 13.</em></p>
-
----
-
-## Circuito 14
-
-
-<p align="center"><em>Imagen del circuito 14 realizado en Tinkercad junto con su código.</em></p>
-
-
-<p align="center"><em>Imagen de la elaboración física del circuito 14.</em></p>
-
----
-
-## Circuito 15
-
-
-<p align="center"><em>Imagen del circuito 15 realizado en Tinkercad junto con su código.</em></p>
-
-
-<p align="center"><em>Imagen de la elaboración física del circuito 15.</em></p>
-
----
-
-## Circuito 16
-
-
-<p align="center"><em>Imagen del circuito 16 realizado en Tinkercad junto con su código.</em></p>
-
-
-<p align="center"><em>Imagen de la elaboración física del circuito 16.</em></p>
-
 ---
 
 ## 3_Arduino Básico: Servomotores
@@ -333,7 +275,7 @@ En esta sección se trabajó con servomotores. Estos motores permiten controlar 
 
 ---
 
-## Circuito 17
+## Circuito 11
 
 ![Circuito 17 en Tinkercad](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/3-17.png)
 
@@ -345,7 +287,7 @@ En esta sección se trabajó con servomotores. Estos motores permiten controlar 
 
 ---
 
-## Circuito 18
+## Circuito 12
 
 ![Circuito 18 en Tinkercad](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/3-18.png)
 
@@ -357,7 +299,7 @@ En esta sección se trabajó con servomotores. Estos motores permiten controlar 
 
 ---
 
-## Circuito 19
+## Circuito 13.1
 
 
 <p align="center"><em>Imagen del circuito 19 realizado en Tinkercad junto con su código.</em></p>
@@ -367,7 +309,7 @@ En esta sección se trabajó con servomotores. Estos motores permiten controlar 
 
 ---
 
-## Circuito 19.2
+## Circuito 13.2
 
 
 <p align="center"><em>Imagen del circuito 19.2 realizado en Tinkercad junto con su código.</em></p>
@@ -377,7 +319,7 @@ En esta sección se trabajó con servomotores. Estos motores permiten controlar 
 
 ---
 
-## Circuito 20
+## Circuito 14
 
 ![Circuito 20 en Tinkercad](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/3-20.png)
 
@@ -389,7 +331,7 @@ En esta sección se trabajó con servomotores. Estos motores permiten controlar 
 
 ---
 
-## Circuito 21
+## Circuito 15
 
 
 <p align="center"><em>Imagen del circuito 21 realizado en Tinkercad junto con su código.</em></p>
