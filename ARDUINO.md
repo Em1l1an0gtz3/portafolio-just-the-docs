@@ -271,7 +271,7 @@ En esta sección se utilizaron las entradas digitales del Arduino. Estas entrada
 
 # Descripción
 
-En esta sección se trabajó con servomotores. Estos motores permiten controlar su posición mediante ángulos específicos. También se utilizó un potenciómetro para cambiar la posición del servomotor de manera manual. Los circuitos de este apartado van del número 17 al 21.
+En esta sección se trabajó con servomotores. Estos motores permiten controlar su posición mediante ángulos específicos. También se utilizó un potenciómetro para cambiar la posición del servomotor de manera manual. Los circuitos de este apartado van del número 11 al 15.
 
 ---
 
@@ -279,11 +279,11 @@ En esta sección se trabajó con servomotores. Estos motores permiten controlar 
 
 ![Circuito 17 en Tinkercad](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/3-17.png)
 
-<p align="center"><em>Imagen del circuito 17 realizado en Tinkercad junto con su código.</em></p>
+<p align="center"><em>Imagen del circuito 11 realizado en Tinkercad junto con su código.</em></p>
 
 ![Circuito 17 físico](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/foto%2017y18.jpg)
 
-<p align="center"><em>Imagen de la elaboración física del circuito 17.</em></p>
+<p align="center"><em>Imagen de la elaboración física del circuito 11.</em></p>
 
 ---
 
@@ -291,31 +291,31 @@ En esta sección se trabajó con servomotores. Estos motores permiten controlar 
 
 ![Circuito 18 en Tinkercad](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/3-18.png)
 
-<p align="center"><em>Imagen del circuito 18 realizado en Tinkercad junto con su código.</em></p>
+<p align="center"><em>Imagen del circuito 12 realizado en Tinkercad junto con su código.</em></p>
 
 ![Circuito 18 físico](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/foto%2017y18.jpg)
 
-<p align="center"><em>Imagen de la elaboración física del circuito 18.</em></p>
+<p align="center"><em>Imagen de la elaboración física del circuito 12.</em></p>
 
 ---
 
-## Circuito 13.1
+## Circuito 13
 
 
-<p align="center"><em>Imagen del circuito 19 realizado en Tinkercad junto con su código.</em></p>
+<p align="center"><em>Imagen del circuito 13 realizado en Tinkercad junto con su código.</em></p>
 
 
-<p align="center"><em>Imagen de la elaboración física del circuito 19.</em></p>
+<p align="center"><em>Imagen de la elaboración física del circuito 13.</em></p>
 
 ---
 
 ## Circuito 13.2
 
 
-<p align="center"><em>Imagen del circuito 19.2 realizado en Tinkercad junto con su código.</em></p>
+<p align="center"><em>Imagen del circuito 13.2 realizado en Tinkercad junto con su código.</em></p>
 
 
-<p align="center"><em>Imagen de la elaboración física del circuito 19.2 .</em></p>
+<p align="center"><em>Imagen de la elaboración física del circuito 13.2 .</em></p>
 
 ---
 
@@ -323,21 +323,21 @@ En esta sección se trabajó con servomotores. Estos motores permiten controlar 
 
 ![Circuito 20 en Tinkercad](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/3-20.png)
 
-<p align="center"><em>Imagen del circuito 20 realizado en Tinkercad junto con su código.</em></p>
+<p align="center"><em>Imagen del circuito 14 realizado en Tinkercad junto con su código.</em></p>
 
 ![Circuito 20 físico](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/foto%2020.jpg)
 
-<p align="center"><em>Imagen de la elaboración física del circuito 20.</em></p>
+<p align="center"><em>Imagen de la elaboración física del circuito 14.</em></p>
 
 ---
 
 ## Circuito 15
 
 
-<p align="center"><em>Imagen del circuito 21 realizado en Tinkercad junto con su código.</em></p>
+<p align="center"><em>Imagen del circuito 15 realizado en Tinkercad junto con su código.</em></p>
 
 
-<p align="center"><em>Imagen de la elaboración física del circuito 21.</em></p>
+<p align="center"><em>Imagen de la elaboración física del circuito 15.</em></p>
 
 ----
 ## Videos de Practicas
