@@ -18,52 +18,102 @@ Arduino es una plataforma de hardware y software de código abierto que permite 
 
 Primero se conecta la placa Arduino UNO a la computadora mediante un cable USB. Después se escribe el programa o *sketch* en Arduino IDE, se verifica que el código no tenga errores y finalmente se carga a la placa para comprobar el funcionamiento del circuito.
 
-# Lista de materiales
+Materiales utilizados 
 
-## Arduino UNO
+| Material | Cantidad | Descripción |
+|:---------|:--------:|:------------|
+| Arduino Uno | 1 | Es la placa principal que recibe y ejecuta el código de cada circuito. |
+| Protoboard | 1 | Permite conectar los componentes sin tener que soldarlos. |
+| Cable USB tipo A-B | 1 | Conecta el Arduino a la computadora, proporciona energía y permite cargar el código. |
+| Cables jumper | Varios | Se utilizan para realizar las conexiones entre el Arduino, la protoboard y los demás componentes. |
+| LEDs rojos | 5 o más | Emiten luz cuando reciben corriente eléctrica y sirven como indicadores visuales. |
+| Resistencias de 220 Ω o 330 Ω | Varias | Limitan la corriente que reciben los LEDs para evitar que se dañen. |
+| Resistencias de 10 kΩ | 2 | Mantienen estable la señal de entrada de los botones y evitan lecturas incorrectas. |
+| Botones pulsadores | 2 | Funcionan como interruptores momentáneos y envían una señal cuando son presionados. |
+| Potenciómetro | 1 | Es una resistencia variable. Al girar su perilla cambia el valor de la señal que recibe el Arduino. |
+| Microservomotor SG90 | 1 | Es un motor pequeño cuyo ángulo puede controlarse mediante una señal enviada por Arduino. |
+| Display digital de 7 segmentos | 1 | Está formado por siete pequeños segmentos luminosos que permiten mostrar números del 0 al 9. |
 
-Placa con el microcontrolador que ejecuta los programas y controla los componentes del circuito.
+---
+## Arduino Uno
 
-## Cable USB-A a USB-B
+El Arduino Uno es la placa principal de los circuitos. Recibe las señales de entrada, ejecuta el código y controla los componentes conectados a sus pines.
 
-Se utiliza para conectar el Arduino UNO a la computadora, cargar los programas y proporcionar alimentación a la placa.
+![Arduino Uno](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/arduino%20.png)
+
+<p align="center"><em>Figura 1. Placa Arduino Uno utilizada en los circuitos.</em></p>
 
 ## Protoboard
 
-Tablero de pruebas que permite realizar conexiones de circuitos electrónicos sin necesidad de soldar.
+La protoboard es una placa de pruebas que permite conectar componentes electrónicos sin soldarlos. Sus orificios internos están unidos en grupos para facilitar las conexiones.
 
-## Jumpers
+![Protoboard](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/protoboard.jpg)
 
-Cables utilizados para realizar las conexiones entre el Arduino, la protoboard y los diferentes componentes.
+<p align="center"><em>Figura 2. Protoboard utilizada para montar los circuitos.</em></p>
 
-## LED
+## Cable USB tipo A-B
 
-Diodo emisor de luz utilizado como indicador visual para comprobar las salidas digitales del Arduino.
+Este cable conecta el Arduino Uno con la computadora. Sirve para alimentar la placa y cargar los programas realizados en Arduino IDE.
+
+![Cable USB](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/cableusb.jpg)
+
+<p align="center"><em>Figura 3. Cable USB utilizado para conectar el Arduino.</em></p>
+
+## Cables jumper
+
+Los cables jumper permiten unir los pines del Arduino con los componentes colocados en la protoboard. Se utilizaron cables de diferentes colores para distinguir las conexiones.
+
+![Cables jumper](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/jumpers.jpg)
+
+<p align="center"><em>Figura 4. Cables jumper utilizados en las conexiones.</em></p>
+
+## LEDs
+
+Los LEDs son diodos que producen luz cuando la corriente circula en la dirección correcta. La pata larga es el positivo o ánodo y la corta es el negativo o cátodo.
+
+![LEDs](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/leds.jpg)
+
+<p align="center"><em>Figura 5. LEDs utilizados como indicadores visuales.</em></p>
 
 ## Resistencias
 
-Componentes utilizados para limitar la corriente y proteger los elementos electrónicos. Se utilizaron resistencias de **1 kΩ y 220 Ω**.
+Las resistencias limitan el paso de corriente eléctrica. Las de 220 Ω o 330 Ω protegen los LEDs, mientras que las de 10 kΩ ayudan a mantener estable la lectura de los botones.
 
-## Display de 7 segmentos
+![Resistencias](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/resisitencias.jpg)
 
-Dispositivo formado por varios segmentos LED que permite representar números y algunos caracteres.
+<p align="center"><em>Figura 6. Resistencias utilizadas en los circuitos.</em></p>
 
-## Servomotor 9g
+## Botones pulsadores
 
-Motor que permite controlar la posición de su eje mediante señales enviadas desde el Arduino.
+Los botones pulsadores funcionan como interruptores momentáneos. Cuando se presionan cierran el circuito y envían una señal al Arduino; al soltarlos regresan a su estado original.
+
+![Botones](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/pulsador.jpg)
+
+<p align="center"><em>Figura 7. Botones pulsadores utilizados como entradas.</em></p>
 
 ## Potenciómetro
 
-Resistencia variable utilizada para modificar un valor de entrada y controlar diferentes comportamientos del circuito.
+El potenciómetro es una resistencia variable de tres terminales. Al girar su perilla cambia el voltaje de salida, permitiendo controlar valores como la posición del servomotor.
 
-## Fuente de poder
+![Potenciómetro](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/Potentiometer.jpg)
 
-Fuente utilizada para proporcionar alimentación eléctrica a los componentes cuando se requiere una alimentación externa.
+<p align="center"><em>Figura 8. Potenciómetro utilizado para controlar el servomotor.</em></p>
 
-## Push button (NO)
+## Microservomotor SG90
 
-Botón normalmente abierto utilizado como entrada digital para enviar una señal al Arduino al ser presionado.
+El microservomotor SG90 es un motor pequeño que puede colocarse en diferentes ángulos. Cuenta con tres conexiones: alimentación, tierra y señal de control.
 
+![Microservomotor SG90](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/servo.jpg)
+
+<p align="center"><em>Figura 9. Microservomotor utilizado en uno de los circuitos.</em></p>
+
+## Display digital de 7 segmentos
+
+El display de 7 segmentos está formado por siete secciones luminosas identificadas con las letras de la **A** a la **G**. Arduino enciende diferentes combinaciones de segmentos para representar los números del 0 al 9. Algunos modelos también incluyen un punto decimal.
+
+![Display de 7 segmentos](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/display.jpg)
+
+<p align="center"><em>Figura 10. Display digital de 7 segmentos.</em></p>
 ---
 
 # Prácticas de Arduino
