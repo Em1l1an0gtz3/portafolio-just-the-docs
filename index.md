@@ -8,6 +8,15 @@ nav_order: 1
 
 Bienvenido a mi portafolio.
 
+<div class="profile-card">
+  <img class="profile-card__image" src="{{ '/INGEMI.jpeg' | relative_url }}" alt="Fotografía de Emiliano Gutiérrez">
+  <div class="profile-card__text">
+    **Ingeniería Mecatrónica y Sistemas Ciberfísicos · IBERO**
+
+    Este es mi espacio personal dentro del portafolio. Aquí comparto mi formación, mis intereses y el trabajo que voy construyendo durante la carrera.
+  </div>
+</div>
+
 Soy estudiante de Universidad y aquí quiero compartir un poco sobre mí, las cosas que me gustan y algunos de los trabajos que he hecho durante mis estudios de primer semestre.
 
 ## Sobre mí
