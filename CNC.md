@@ -4,6 +4,10 @@ title: CNC
 nav_order: 10
 ---
 
+# Proyecto CNC
 
-El proyecto está por concluirse, por el momento no podría decir que esta terminado, sino que está en proceso de concluirse
+Esta actividad fue realizada en equipo junto con un compañero. Para consultar el desarrollo del proyecto, el procedimiento y las evidencias del trabajo, puedes visitar su portafolio en el siguiente enlace:
+
+[Ver proyecto CNC en el portafolio de mi compañero](https://fernxndxro.github.io/portafolio-just-the-docs/semana-8/)
+
 ---
