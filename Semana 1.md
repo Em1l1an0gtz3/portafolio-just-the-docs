@@ -5,7 +5,7 @@ nav_order: 2
 ---
 
 # Semana 1
-# Semana 1: Portafolio web
+# Portafolio web
 
 ## Introducción
 
