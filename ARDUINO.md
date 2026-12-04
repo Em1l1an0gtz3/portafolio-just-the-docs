@@ -277,11 +277,11 @@ En esta sección se trabajó con servomotores. Estos motores permiten controlar 
 
 ## Circuito 11
 
-![Circuito 17 en Tinkercad](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/3-17.png)
+![Circuito 11 en Tinkercad](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/3-17.png)
 
 <p align="center"><em>Imagen del circuito 11 realizado en Tinkercad junto con su código.</em></p>
 
-![Circuito 17 físico](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/foto%2017y18.jpg)
+![Circuito 11 físico](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/foto%2017y18.jpg)
 
 <p align="center"><em>Imagen de la elaboración física del circuito 11.</em></p>
 
@@ -289,11 +289,11 @@ En esta sección se trabajó con servomotores. Estos motores permiten controlar 
 
 ## Circuito 12
 
-![Circuito 18 en Tinkercad](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/3-18.png)
+![Circuito 12 en Tinkercad](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/3-18.png)
 
 <p align="center"><em>Imagen del circuito 12 realizado en Tinkercad junto con su código.</em></p>
 
-![Circuito 18 físico](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/foto%2017y18.jpg)
+![Circuito 12 físico](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/foto%2017y18.jpg)
 
 <p align="center"><em>Imagen de la elaboración física del circuito 12.</em></p>
 
@@ -321,11 +321,11 @@ En esta sección se trabajó con servomotores. Estos motores permiten controlar 
 
 ## Circuito 14
 
-![Circuito 20 en Tinkercad](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/3-20.png)
+![Circuito 14 en Tinkercad](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/3-20.png)
 
 <p align="center"><em>Imagen del circuito 14 realizado en Tinkercad junto con su código.</em></p>
 
-![Circuito 20 físico](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/foto%2020.jpg)
+![Circuito 14 físico](https://raw.githubusercontent.com/saramonkis/Saramonkiss/main/assets/img/03-arduino/foto%2020.jpg)
 
 <p align="center"><em>Imagen de la elaboración física del circuito 14.</em></p>
 
