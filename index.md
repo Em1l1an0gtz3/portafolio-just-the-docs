@@ -4,11 +4,11 @@ title: Emiliano Gutiérrez
 nav_order: 1
 ---
 
-# Hola, soy Emiliano 👋
+# Hola, soy Emiliano :D
 
 Bienvenido a mi portafolio.
 
-Soy estudiante de Universidad y aquí quiero compartir un poco sobre mí, las cosas que me gustan y algunos de los trabajos que he hecho durante mis estudios.
+Soy estudiante de Universidad y aquí quiero compartir un poco sobre mí, las cosas que me gustan y algunos de los trabajos que he hecho durante mis estudios de primer semestre.
 
 ## Sobre mí
 
@@ -47,7 +47,7 @@ Durante la preparatoria he trabajado en proyectos de diferentes materias. Alguno
 
 ## Lo que estoy estudiando
 
-Después de terminar la preparatoria quiero estudiar una carrera relacionada con la **ingeniería**. Me interesan especialmente áreas como la mecánica, electrónica y mecatrónica.
+Después de terminar la preparatoria ingrese a la Universidad Iberoamericana en la CDMX para estudiar ingeniería Mecatronica. Me interesan especialmente áreas como la mecánica, electrónica y mecatrónica.
 
 
 ## Para este portafolio
