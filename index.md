@@ -11,7 +11,7 @@ Bienvenido a mi portafolio.
 <div class="profile-card">
   <img class="profile-card__image" src="{{ '/EMICONIÑAKI.jpeg' | relative_url }}" alt="Fotografía de Emiliano Gutiérrez">
   <div class="profile-card__text">
-    Ingeniería Mecatrónica y Sistemas Ciberfísicos · IBERO
+    Ingeniería Mecatrónica y Sistemas Ciberfísicos ·
 
     Este es mi espacio personal dentro del portafolio. Aquí comparto mi formación, mis intereses y el trabajo que voy construyendo durante la carrera.
   </div>
